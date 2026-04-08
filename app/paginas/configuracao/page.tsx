@@ -63,7 +63,7 @@ export default function Configuracao() {
               <h2 className="text-xl font-bold">* Reiniciar o visual studio</h2>
             </div>
             <p className="text-zinc-600 dark:text-zinc-400">
-              Lembre-se de após a instalação fechar o visual studio code e abrir novamente
+              Lembre-se de após a instalação fechar o visual studio code e abrir novamente!
             </p>
             <p className="text-zinc-600 dark:text-zinc-400">
               no terminal do VS code verifique se a versão do github foi instalada 
