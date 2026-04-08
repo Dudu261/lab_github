@@ -60,7 +60,7 @@ export default function Configuracao() {
           <section className="flex flex-col gap-4">
             <div className="flex items-center gap-3">
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-white text-sm font-bold">1.2</span>
-              <h2 className="text-xl font-bold">Reiniciar o visual studio</h2>
+              <h2 className="text-xl font-bold">* Reiniciar o visual studio</h2>
             </div>
             <p className="text-zinc-600 dark:text-zinc-400">
               Lembre-se de após a instalação fechar o visual studio code e abrir novamente
